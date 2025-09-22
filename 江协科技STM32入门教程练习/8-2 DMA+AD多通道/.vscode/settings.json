@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stm32f10x.h": "c"
+    },
+    "C_Cpp.codeAnalysis.clangTidy.checks.disabled": [
+        "clang-diagnostic-pointer-to-int-cast"
+    ]
+}

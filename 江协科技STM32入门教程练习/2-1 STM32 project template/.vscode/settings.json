@@ -1,0 +1,10 @@
+{
+    "KeilAssistant.Project.ExcludeList": [
+
+        "template.uvproj",
+        "template.uvprojx"
+    ],
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.codeAnalysis.clangTidy.enabled": true,
+    "C_Cpp.codeAnalysis.clangTidy.headerFilter": ""
+}

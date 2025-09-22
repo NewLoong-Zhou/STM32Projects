@@ -1,0 +1,29 @@
+#include "stm32f10x.h" // Device header
+#include "Delay.h"
+#include "OLED.h"
+#include "Motor.h"
+#include "Key.h"
+float Speed = 0;
+
+int main(void)
+{
+  OLED_Init();
+  Key_init();
+  Motor_Init();
+  
+  OLED_ShowString(1, 1, "Tar_Speed:");
+
+  while (1)
+  {
+    if (Key_GetNum() == 1)
+    {
+        Speed += 20;
+        if (Speed > 100)
+        Speed = -100;
+    }
+
+    Motor_SetSpeed(Speed);
+    OLED_ShowSignedNum(1, 11, Speed, 3);
+  }
+}
+

@@ -1,0 +1,5 @@
+Load "c:\\Users\\65723\\Desktop\\STM32Projects\\5-2 旋转编码器计次\\Objects\\Project.axf" 
+_____^
+*** error 56: cannot open file
+Error: Flash Download failed  -  Could not load file 'c:\Users\65723\Desktop\STM32Projects\5-2 旋转编码器计次\Objects\Project.axf'
+Flash Load finished at 16:26:07

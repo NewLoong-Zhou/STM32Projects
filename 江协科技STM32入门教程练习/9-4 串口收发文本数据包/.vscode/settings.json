@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "stm32f10x.h": "c",
+        "stddef.h": "c"
+    },
+    "C_Cpp.codeAnalysis.clangTidy.checks.disabled": [
+    ],
+    "C_Cpp.default.cppStandard": "c++26",
+    "C_Cpp.default.cStandard": "c17",
+    "cortex-debug.armToolchainPath.windows": "",
+    "cortex-debug.stm32cubeprogrammer.windows": "",
+    "vetur.completion.scaffoldSnippetSources": {
+
+        "workspace": "💼",
+        "user": "🗒️",
+        "vetur": "✌"
+    },
+    "cortex-debug.armToolchainPath": "",
+    "cortex-debug.armToolchainPath.osx": ""
+}

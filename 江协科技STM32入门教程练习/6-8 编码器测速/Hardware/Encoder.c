@@ -1,0 +1,45 @@
+#include "Encoder.h"
+
+void Encoder_Init(void)
+{
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);
+    RCC_APB1PeriphClockCmd(RCC_APB1Periph_TIM3, ENABLE);
+
+    //复用PA6，PA7，设置为输入模式
+    GPIO_InitTypeDef GPIO_InitStructure;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_6 | GPIO_Pin_7;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_Init(GPIOA, &GPIO_InitStructure);    
+
+    TIM_TimeBaseInitTypeDef TIM_TimeBaseInitStructure;
+    TIM_TimeBaseInitStructure.TIM_ClockDivision = TIM_CKD_DIV1;
+    TIM_TimeBaseInitStructure.TIM_CounterMode = TIM_CounterMode_Up;
+    TIM_TimeBaseInitStructure.TIM_Period = 65536 - 1;
+    //预分频不分配，A相一个脉冲计数自增一次
+    TIM_TimeBaseInitStructure.TIM_Prescaler = 1 - 1;
+    TIM_TimeBaseInitStructure.TIM_RepetitionCounter = 0;
+    TIM_TimeBaseInit(TIM3, &TIM_TimeBaseInitStructure);
+
+    TIM_ICInitTypeDef ICInitStructure;
+    TIM_ICStructInit(&ICInitStructure);
+
+    ICInitStructure.TIM_Channel = TIM_Channel_1;
+    ICInitStructure.TIM_ICFilter = 0xF;
+    TIM_ICInit(TIM3, &ICInitStructure);
+    ICInitStructure.TIM_Channel = TIM_Channel_2;
+    ICInitStructure.TIM_ICFilter = 0xF;
+    TIM_ICInit(TIM3, &ICInitStructure);
+
+    /*其实TI1和TI2都计数可以提高计数精度，但我很叛逆*/
+    TIM_EncoderInterfaceConfig(TIM3, TIM_EncoderMode_TI1, TIM_ICPolarity_Falling, TIM_ICPolarity_Falling);
+    TIM_Cmd(TIM3, ENABLE);
+}
+
+int16_t Encoder_Get(void)
+{
+    int16_t Temp;
+    Temp = TIM_GetCounter(TIM3);
+    TIM_SetCounter(TIM3, 0);
+    return Temp;
+}
