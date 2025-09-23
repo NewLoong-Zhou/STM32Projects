@@ -53,7 +53,9 @@
     - OLED屏幕将立即更新，显示出与遥控器设定一致的空调状态信息。
 
 **效果描述**： OLED屏幕上模拟了一个简洁的空调状态界面，清晰地显示了模式、温度数字、风力和风向的文本提示。
+
 [示例：空调工作参数显示（制热模式，强力模式，自动风，不摆风，温度27摄氏度）](https://github.com/NewLoong-Zhou/STM32Projects/blob/main/STM32%E6%98%BE%E7%A4%BA%E7%A9%BA%E8%B0%83%E5%B7%A5%E4%BD%9C%E5%8F%82%E6%95%B0.jpg?raw=true "示例：空调工作参数显示（制热模式，强力模式，自动风，不摆风，温度27摄氏度）")
+
 [空调遥控器对应显示的参数](https://github.com/NewLoong-Zhou/STM32Projects/blob/main/%E7%A9%BA%E8%B0%83%E9%81%A5%E6%8E%A7%E5%99%A8.jpg?raw=true "空调遥控器对应显示的参数")
 
 ## 致谢
