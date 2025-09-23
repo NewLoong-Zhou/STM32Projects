@@ -3,11 +3,11 @@
         {
             "name": "Target 1",
             "includePath": [
-                "c:\\Users\\65723\\Desktop\\STM32Projects\\小玩具\\空调遥控器控制STM32\\Start",
-                "c:\\Users\\65723\\Desktop\\STM32Projects\\小玩具\\空调遥控器控制STM32\\User",
-                "c:\\Users\\65723\\Desktop\\STM32Projects\\小玩具\\空调遥控器控制STM32\\Library",
-                "c:\\Users\\65723\\Desktop\\STM32Projects\\小玩具\\空调遥控器控制STM32\\System",
-                "c:\\Users\\65723\\Desktop\\STM32Projects\\小玩具\\空调遥控器控制STM32\\Hardware",
+                "c:\\Users\\65723\\Desktop\\STM32Projects\\自建项目\\STM32 空调遥控器红外解码与模拟显示系统\\Start",
+                "c:\\Users\\65723\\Desktop\\STM32Projects\\自建项目\\STM32 空调遥控器红外解码与模拟显示系统\\User",
+                "c:\\Users\\65723\\Desktop\\STM32Projects\\自建项目\\STM32 空调遥控器红外解码与模拟显示系统\\Library",
+                "c:\\Users\\65723\\Desktop\\STM32Projects\\自建项目\\STM32 空调遥控器红外解码与模拟显示系统\\System",
+                "c:\\Users\\65723\\Desktop\\STM32Projects\\自建项目\\STM32 空调遥控器红外解码与模拟显示系统\\Hardware",
                 "D:\\Keil_v5\\ARM\\ARMCC\\include",
                 "D:\\Keil_v5\\ARM\\ARMCC\\include\\rw"
             ],
